@@ -21,7 +21,7 @@ Crear un archivo personal, situado y consultable que:
 
 1. Registrar la fecha local y la zona horaria.
 2. Anotar la palabra del día, el idioma y un enlace a la fuente del juego. Indicar si se completó el reto, sin publicar datos de cuenta.
-3. Identificar el billete observado: país o jurisdicción, moneda, denominación y serie o año de emisión cuando pueda verificarse.
+3. Identificar el billete observado: país o jurisdicción, moneda, denominación y serie o año de emisión cuando pueda verificarse. Para billetes argentinos, contrastar esos datos con el [listado oficial de billetes y monedas en vigencia del BCRA](https://www.bcra.gob.ar/billetes-y-monedas-en-vigencia/).
 4. Escribir una nota breve sobre el vínculo —o la falta de vínculo— entre palabra y billete. Separar observación personal de dato histórico y añadir fuentes para afirmaciones verificables.
 5. Registrar costos efectivamente incurridos en una categoría simple. Si no hubo costo, consignar cero; no realizar transacciones para generar una traza.
 6. Revisar periódicamente accesibilidad, privacidad, derechos de uso de imágenes y calidad de las fuentes.
@@ -79,5 +79,6 @@ La propuesta puede incorporarse a la conversación de **InnoApps Librería / Maj
 ## Referencias iniciales
 
 - [Juego de la palabra del día de Binance](https://www.binance.com/): enlace general; confirmar la URL exacta del juego y su disponibilidad antes de publicar cada registro.
+- [BCRA - Billetes y monedas en vigencia](https://www.bcra.gob.ar/billetes-y-monedas-en-vigencia/): fuente oficial para verificar datos de emisión y vigencia de billetes argentinos.
 - [billete.ar](https://billete.ar/): referencia indicada para esta propuesta; revisar su contenido y condiciones antes de citarlo como fuente.
 - [Majorana1](https://github.com/GabrielHernanDiPaolo/Majorana1): marco institucional mencionado por quien propone la edición.
